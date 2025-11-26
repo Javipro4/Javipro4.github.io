@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Javi Botella</title>
+<style>
+/* Body y tipografía */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #0d1117; /* Fondo tipo GitHub */
+    color: #c9d1d9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    margin: 40px 0 20px 0;
+    color: #0366d6; /* Azul GitHub */
+}
+
+/* Contenedor de cards */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 800px; /* Limita el ancho total */
+}
+
+/* Cards */
+.card {
+    background-color: #161b22; /* Gris/azulado más claro */
+    padding: 15px 20px;
+    margin: 15px 0;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 100%;
+    max-width: 600px; /* Cards no tan largas horizontalmente */
+}
+
+/* Hover effect */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+/* Links */
+.card a {
+    margin-right: 10px;
+    text-decoration: none;
+    color: #58a6ff;
+    font-weight: 500;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+/* Subtítulos de los cards */
+.card h3 {
+    margin-top: 0;
+    color: #c9d1d9;
+}
+
+/* Texto de los cards */
+.card p {
+    line-height: 1.4;
+    color: #8b949e; /* gris claro secundario */
+    margin-bottom: 10px;
+}
+</style>
+</head>
+<body>
+
+<h1>Portfolio – Javi Botella</h1>
+
+<div class="container">
+  <div class="card">
+    <h3>Claquetin – Proyecto Web</h3>
+    <p>Proyecto web desarrollado con HTML, CSS y JavaScript. Diseño responsive e interacción dinámica.</p>
+    <a href="https://github.com/javipro4/claquetin-web-proyecto">Ver código</a>
+  </div>
+
+  <div class="card">
+    <h3>El Túnel – Cortometraje Audiovisual</h3>
+    <p>Proyecto de narrativa, grabación y postproducción audiovisual.</p>
+    <a href="https://www.youtube.com/watch?v=Y27bvfkTp8M">Ver cortometraje</a>
+    <a href="https://github.com/javipro4/el-tunel-cortometraje">Ficha técnica</a>
+  </div>
+
+  <div class="card">
+    <h3>Gotham – Videojuego Unity</h3>
+    <p>Juego desarrollado en Unity con mecánicas de movimiento, colisiones e interacción con objetos.</p>
+    <a href="https://github.com/javipro4/gotham-unity">Ver código</a>
+  </div>
+
+  <div class="card">
+    <h3>Stitching de Imágenes – Proyecto Python</h3>
+    <p>Unión de varias imágenes en panorámicas usando algoritmos de procesamiento y datasets en Python.</p>
+    <a href="https://github.com/javipro4/stitching-imagenes">Ver código</a>
+  </div>
+</div>
+
+</body>
+</html>
