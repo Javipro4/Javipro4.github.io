@@ -19,4 +19,4 @@ Portfolio web.
 [https://javipro4.github.io](https://javipro4.github.io)
 
 ## Autor
-Javi Botella – Estudiante UPV
+Javi Botella – Graduado UPV
